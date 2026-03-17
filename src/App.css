@@ -270,6 +270,7 @@
   display: flex;
   gap: 10px;
   justify-content: center;
+  margin-top: 28px;
   flex-wrap: wrap;
 }
 .hero-scroll-indicator {
@@ -1009,7 +1010,7 @@ a.contact-row:hover { color: var(--eventini-primary); }
     justify-content: space-between;
     align-items: center;
     min-height: 100dvh;
-    padding: clamp(48px, 8vh, 72px) 18px clamp(60px, 10vh, 88px);
+    padding: clamp(48px, 8vh, 72px) 18px clamp(60px, 10vh, 84px);
     width: 100%;
   }
   .hero-glass-card { padding: 18px 20px; border-radius: 16px; width: 100%; }
@@ -1044,7 +1045,7 @@ a.contact-row:hover { color: var(--eventini-primary); }
   .slot-loc { font-size: 13px; line-height: 1.4; }
   .slot-addr { font-size: 11px; }
   .schedule-day { padding: 16px 14px; }
-  .hero-content { padding: clamp(48px, 8vh, 72px) 16px clamp(60px, 10vh, 88px); }
+  .hero-content { padding: clamp(48px, 8vh, 72px) 16px clamp(60px, 10vh, 84px); }
   .hero-glass-card { padding: 28px 20px; border-radius: 16px; }
   .gallery-item { width: 200px; height: 150px; }
 }
